@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Austurm 👋
 
-<!--
-**Austurm/Austurm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Austurm is a developer known for turning "just a quick Discord status" into a multi-hour production with a public repo, a website and a test suite.
 
-Here are some ideas to get you started:
+He is not a perfectionist. He simply needs to know exactly which of 129 pixel crabs appears when he hits a usage limit, and for how long.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Colleagues describe him as decisive, until the next screenshot. He prefers simple solutions, and will say so right after asking for the timer to run every nanosecond.
+
+Things Austurm believes
+
+- 1 millisecond is a reasonable polling interval.
+- "Remove it." "Undo." "Actually remove it." is a valid workflow.
+- A question mark is not a request. Please don't change anything.
+
+In the news
+
+- Local Man Asks If 0.01 Seconds Is Possible, Then 1ms, Then 1 Nanosecond
+- Austurm's Discord Status Now More Accurate Than Most Weather Forecasts
+- "It Was Supposed To Be a Fun Project," Says Man at Hour Six
+- Clawd Finally Allowed to Rest After 60-Second Idle Delay Approved
