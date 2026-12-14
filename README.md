@@ -4,7 +4,7 @@ Austurm is a developer known for turning "Discord activity status" into a multi-
 
 He is not a perfectionist. He simply needs to know exactly which of 129 pixel crabs appears when he hits a usage limit, and for how long.
 
-I would describe him as decisive, until the next screenshot. He prefers simple solutions, and will say so right after asking for the timer to run every nanosecond.
+Agents describe him as decisive, until the next screenshot. He prefers simple solutions, and will say so right after asking for the timer to run every nanosecond.
 
 ## Things Austurm believes
 
