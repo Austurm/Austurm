@@ -1,4 +1,4 @@
-Hi, I'm Austurm 👋
+# Hi, I'm Austurm 👋
 
 Austurm is a developer known for turning "just a quick Discord status" into a multi-hour production with a public repo, a website and a test suite.
 
@@ -6,13 +6,13 @@ He is not a perfectionist. He simply needs to know exactly which of 129 pixel cr
 
 Colleagues describe him as decisive, until the next screenshot. He prefers simple solutions, and will say so right after asking for the timer to run every nanosecond.
 
-Things Austurm believes
+## Things Austurm believes
 
 - 1 millisecond is a reasonable polling interval.
 - "Remove it." "Undo." "Actually remove it." is a valid workflow.
 - A question mark is not a request. Please don't change anything.
 
-In the news
+## In the news
 
 - Local Man Asks If 0.01 Seconds Is Possible, Then 1ms, Then 1 Nanosecond
 - Austurm's Discord Status Now More Accurate Than Most Weather Forecasts
