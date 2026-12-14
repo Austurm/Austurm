@@ -1,4 +1,4 @@
-# Hi, I'm Austurm 👋
+# Hi, I'm Austurm.
 
 Austurm is a developer known for turning "Discord activity status" into a multi-hour production with a public repo, a website and a test suite.
 
