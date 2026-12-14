@@ -1,6 +1,6 @@
 # Hi, I'm Austurm 👋
 
-Austurm is a developer known for turning "Just a quick Discord activity status" into a multi-hour production with a public repo, a website and a test suite.
+Austurm is a developer known for turning "Discord activity status" into a multi-hour production with a public repo, a website and a test suite.
 
 He is not a perfectionist. He simply needs to know exactly which of 129 pixel crabs appears when he hits a usage limit, and for how long.
 
