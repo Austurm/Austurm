@@ -1,32 +1,20 @@
-### > whoami
+# Hi, I'm Austurm.
 
-**Austurm**: a developer known for turning a "Discord activity status" into a multi-hour production, with a public repo, a website and a test suite.
+Austurm is a developer known for turning "Discord activity status" into a multi-hour production with a public repo, a website and a test suite.
 
 He is not a perfectionist. He simply needs to know exactly which of 129 pixel crabs appears when he hits a usage limit, and for how long.
 
-### > cat reviews.txt
+Agents describe him as decisive, until the next screenshot. He prefers simple solutions, and will say so right after asking for the timer to run every nanosecond.
 
-> "Decisive, until the next screenshot."
-> — every agent he has worked with
+## Things Austurm believes
 
-> "Prefers simple solutions, and will say so right after asking for the timer to run every nanosecond."
-> — the same agents
+- 1 millisecond is a reasonable polling interval.
+- "Remove it." "Undo." "Actually remove it." is a valid workflow.
+- A question mark is not a request. Please don't change anything.
 
-### > cat beliefs.json
+## In the news
 
-```json
-{
-  "polling_interval": "1ms is reasonable",
-  "workflow": ["Remove it.", "Undo.", "Actually remove it."],
-  "question_mark": "not a request. Please don't change anything."
-}
-```
-
-### > git log --oneline
-
-```
-a1b2c3d  Ask if 0.01 seconds is possible, then 1ms, then 1 nanosecond
-d4e5f6a  Make Discord status more accurate than most weather forecasts
-b7c8d9e  "It was supposed to be a fun project" (hour six)
-f0a1b2c  Let Clawd rest after the 60-second idle delay was approved
-```
+- Local Man Asks If 0.01 Seconds Is Possible, Then 1ms, Then 1 Nanosecond
+- Austurm's Discord Status Now More Accurate Than Most Weather Forecasts
+- "It Was Supposed To Be a Fun Project." Says Man at Hour Six
+- Clawd Finally Allowed to Rest After 60-Second Idle Delay Approved
