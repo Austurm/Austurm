@@ -8,9 +8,11 @@ Agents describe him as decisive, until the next screenshot. He prefers simple so
 
 ## Things Austurm believes
 
-- 1 millisecond is a reasonable polling interval.
+- 1 millisecond was a reasonable polling interval, until an audit was allowed to override him.
 - "Remove it." "Undo." "Actually remove it." is a valid workflow.
 - A question mark is not a request. Please don't change anything.
+- "Apply all" is a complete code review.
+- Every audit is the final audit.
 
 ## In the news
 
@@ -18,3 +20,8 @@ Agents describe him as decisive, until the next screenshot. He prefers simple so
 - Austurm's Discord Status Now More Accurate Than Most Weather Forecasts
 - "It Was Supposed To Be a Fun Project." Says Man at Hour Six
 - Clawd Finally Allowed to Rest After 60-Second Idle Delay Approved
+- Man Grants Audit Permission to Override All His Preferences; Audit Immediately Undoes His 1ms Timer
+- Local Developer Asks AI for Bio, Asks AI to Undo Bio, Asks AI to Leave History
+- Repo Renamed After Becoming More Than a Folder of GIFs
+
+The crabs: [clawd-rpc](https://github.com/Austurm/clawd-rpc) · [every animation](https://austurm.github.io/clawd-rpc/)
